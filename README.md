@@ -15,3 +15,11 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 ## Installation (important, because you need to install it)
 - Install the Steam-IL2CPP-x64 and put it into your Among Us folder (the folder where your Among Us.exe is)
 - Or download the dll if youve already installed BepInEx
+
+
+
+
+
+
+============================================================================================
+This was made by AI (Gemini), so expect bugs. If you dont like it, dont use it.
