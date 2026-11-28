@@ -7,7 +7,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
   
 - Platform: Steam-only as of now
   
-- Mod Loader: BepInEx 6 IL2CPP (any version of BepInEx 6 is usable, but I recommend 767+)
+- Mod Loader: BepInEx 6 IL2CPP (any version of BepInEx 6 IL2CPP is usable, but I recommend 670+)
 
 ## What it changes
 - Classic bodies & sprites
