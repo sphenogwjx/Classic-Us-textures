@@ -2,7 +2,7 @@
 
 A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, the meetings are kinda slop (yeah yeah I know) I will add more stuff to it. Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4
 
-## CURRENTLY SUPPORTED:
+## Currently supported
 - Among Us v19.0.0, which is 2026.9.29
   
 - Platform: Steam-only as of now
