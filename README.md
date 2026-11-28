@@ -12,7 +12,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 ## What it changes
 - Classic bodies & sprites
   
-- Classic meeting animation (I cant change the meetings themselves, as that would be too hard)
+- Classic meeting animation (I cant change the meetings themselves, as that would be too hard. Even the AI says no)
   
 - Classic fonts & HUD & GUI
   
