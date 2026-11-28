@@ -27,7 +27,10 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 
 
 ============================================================================
+## Credits, License
+- This was originally from AmongUs-Legacy by OvernightAU
+(link: https://github.com/OvernightAU/AmongUs-Legacy)
 
 - This was made by AI (Gemini), so expect bugs. If you dont like it, dont use it.
 
-- Please read the license before modifying my file
+- ### GPL 3.0
