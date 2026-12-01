@@ -5,9 +5,9 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 ## Currently supported
 - Among Us v19.0.0, which is 2026.9.29
   
-- Platform: Steam-only BepInEx folder, and any platform with the correct BepInEx setup and dll
+- Platform: Steam, Epic Games x64
   
-- Mod Loader: BepInEx 6 IL2CPP x64 (any version of BepInEx 6 IL2CPP is usable, but I recommend 670+)
+- Mod Loader: BepInEx 6 IL2CPP x64 (any version of BepInEx 6 IL2CPP is usable, but I recommend 777+)
 
 ## What it changes
 - Classic bodies & sprites
