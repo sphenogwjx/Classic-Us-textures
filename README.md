@@ -1,6 +1,6 @@
 # Classic-Us *(Not the one by Dlovan)*
 
-A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, the meetings are kinda slop (yeah yeah I know) I will add more stuff to it. Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4
+A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, I will try my best to add more stuff to it in-time (from 2 days to 2 weeks). Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4
 
 ## Currently supported
 - Among Us v19.0.0, which is 2026.9.29
@@ -36,7 +36,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 ============================================================================
 ## Credits, License
 - This was originally from AmongUs-Legacy by OvernightAU
-(link https://github.com/OvernightAU/AmongUs-Legacy)
+(which stopped at v17.3, link https://github.com/OvernightAU/AmongUs-Legacy)
 - This was made by AI (Gemini), so expect bugs. If you dont like it, dont use it bro
 - ### Licensed under GPL 3.0
 ============================================================================
