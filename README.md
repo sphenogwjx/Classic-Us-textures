@@ -1,7 +1,8 @@
 # Classic-Us *(Not the one by Dlovan)*
 
-A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, I will try my best to add more stuff to it in-time (from 2 days to 2 weeks). Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4
-*This mod is purely client-sided, you dont need everyone to have the same exact .dll to play)*
+A mod that brings back old game looks (pre-15 player lobbies). It is incomplete, I will try my best to add more stuff to it in-time (from 2 days to 2 weeks). Support on my discord (rarely online, lol): https://discord.gg/VmUHpTWyk4 
+
+*(This mod is purely client-sided, you dont need everyone to have the same exact .dll to play)*
 
 ## Currently supported
 - Among Us v19.0.0, which is 2026.9.29
