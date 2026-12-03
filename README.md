@@ -5,7 +5,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 *(This mod is purely client-sided, you dont need everyone to have the same exact .dll to play)*
 
 ## Currently supported
-- Among Us v19.0.0, which is 2026.9.29
+- Among Us v19.1.0, which is v2026.12.1 (19.0.0 users will still work, but uhh why?)
   
 - Platform: Steam, Epic Games x64
   
