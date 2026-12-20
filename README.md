@@ -20,14 +20,18 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
   
 - Everything is in the dll, you dont need extra stuff
 
+- A "revert" button to go back to the new looks for troubleshooting
+<sup> Press F7 <sup>
+
+## Images
+<img width="450" height="320" alt="image" src="https://github.com/user-attachments/assets/be6417ac-4b97-4772-9760-3abec71d17a5" /> <img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/5471aa6d-5110-4b35-967f-8c8bea14810c" />
+
+
+
 ## Installation (important, because you need to install it)
-- Install the Steam-IL2CPP-x64 and put it into your Among Us folder (the folder where your Among Us.exe is)
+- Install the Steam-IL2CPP-x64 (zip), extract it, and put it into your Among Us folder (the folder where your Among Us.exe is)
   
 - Or download the dll if youve already installed BepInEx
-
-
-
-
 
 
 
