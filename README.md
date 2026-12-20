@@ -21,6 +21,7 @@ A mod that brings back old game looks (pre-15 player lobbies). It is incomplete,
 - Everything is in the dll, you dont need extra stuff
 
 - A "revert" button to go back to the new looks for troubleshooting
+
 <sup> Press F7 <sup>
 
 ## Images
